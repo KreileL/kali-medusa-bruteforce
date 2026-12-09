@@ -1,0 +1,15 @@
+123456
+password
+admin
+msfadmin
+user
+service
+postgres
+batman
+123456789
+qwerty
+letmein
+toor
+12345
+abc123
+senha123
