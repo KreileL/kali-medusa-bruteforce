@@ -11,7 +11,7 @@ EVID="$RAIZ/evidencias"
 mkdir -p "$EVID"
 
 # Trava de segurança: só aceita IPs de redes privadas (RFC 1918).
-# O laboratório usa a rede host-only padrão do VirtualBox (192.168.56.0/24).
+# O laboratório usa o switch interno "LabMedusa" do Hyper-V (192.168.56.0/24).
 validar_alvo() {
   local ip="${1:-}"
   if [[ -z "$ip" ]]; then

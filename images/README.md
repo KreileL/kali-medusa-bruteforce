@@ -4,7 +4,7 @@ Salve os prints aqui com estes nomes (o README principal já aponta para eles):
 
 | Arquivo | O que mostrar |
 |---|---|
-| 01-rede-virtualbox.png | Adaptador das duas VMs em host-only |
+| 01-rede-hyperv.png | Switch interno `LabMedusa` e o adaptador herdado do Metasploitable |
 | 02-ips.png | `ip a` no Kali e `ifconfig` no Metasploitable |
 | 03-nmap.png | Saída do `nmap -sV` |
 | 04-ftp-medusa.png | Medusa com `ACCOUNT FOUND` no FTP |
